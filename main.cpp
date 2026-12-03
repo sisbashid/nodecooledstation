@@ -1,14 +1,6 @@
 #include <string>
 #include <vector>
 
-void collect_triples() {
-    std::vector<int> values;
-    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
-    int total = 0;
-    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
-    (void)total;
-}
-
 void count_spaces() {
     std::string text = "a b  c   d";
     int spaces = 0;
@@ -30,28 +22,17 @@ void count_down() {
     (void)acc;
 }
 
-void merge_text() {
-    std::string a = "quiet";
-    std::string b = "stone";
-    std::string joined = a + "_" + b;
-    (void)joined;
-}
-
 extern "C" int lunar_willow();
-extern "C" void ivory_ripple();
-extern "C" void hidden_beacon();
-extern "C" void still_bridge();
-extern "C" void subtle_maple();
+extern "C" void hidden_signal();
+extern "C" void cobalt_vale();
+extern "C" void lucid_marble();
 
 int main() {
-    collect_triples();
     count_spaces();
     min_of_two();
     count_down();
-    merge_text();
-    ivory_ripple();
-    hidden_beacon();
-    still_bridge();
-    subtle_maple();
+    hidden_signal();
+    cobalt_vale();
+    lucid_marble();
     return lunar_willow();
 }
