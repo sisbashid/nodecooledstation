@@ -31,16 +31,31 @@ void min_of_two() {
     (void)m;
 }
 
+void count_down() {
+    int acc = 0;
+    for (int i = 8; i > 0; --i) acc += i;
+    (void)acc;
+}
+
+void merge_text() {
+    std::string a = "quiet";
+    std::string b = "stone";
+    std::string joined = a + "_" + b;
+    (void)joined;
+}
+
 extern "C" int lunar_willow();
-extern "C" void subtle_spruce();
-extern "C" void verdant_spruce();
+extern "C" void mellow_thorn();
+extern "C" void still_spruce();
 
 int main() {
     collect_triples();
     count_spaces();
     count_zeros();
     min_of_two();
-    subtle_spruce();
-    verdant_spruce();
+    count_down();
+    merge_text();
+    mellow_thorn();
+    still_spruce();
     return lunar_willow();
 }
